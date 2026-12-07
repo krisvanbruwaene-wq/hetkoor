@@ -31,7 +31,7 @@
 				 <td>Cecile Raeymaekers   </td>	<td>Agnes Rogiers          </td>
 		    </tr>                                                               
 		    <tr>                                                                
-				 <td>Claudia Terhagen     </td> <td>Christine Vandefonteyne</td>
+				 <td>Claudia Tenhagen     </td> <td>Christine Vandefonteyne</td>
 		    </tr>                                                               
 		    <tr>                                                                
 				 <td>Nele Van Hove        </td> <td>Rita Vandeloo          </td>
